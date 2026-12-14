@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a16" />
+    <title>AllDays — Desarrollador joven</title>
+    <meta name="description" content="Portafolio profesional de AllDays, desarrollador desde los 9 años." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23b8f23b'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='34' font-weight='800' fill='%23090914'%3EA%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="nav-wrap">
+      <nav class="nav container" aria-label="Navegación principal">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio">
+          <span class="brand-mark">A</span>
+          <span>AllDays</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero container" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Disponible para crear</p>
+          <h1>Hola, soy <span>AllDays.</span></h1>
+          <p class="hero-lead">Desarrollador joven, fan del anime y constructor de ideas digitales que hace realidad desde los 9 años.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Ver mis proyectos <span>↓</span></a>
+            <a class="button button-ghost" href="#trayectoria">Mi trayectoria <span>↓</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Retrato de AllDays">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="portrait">
+            <img src="https://avatars.githubusercontent.com/u/225965834?v=4" alt="Avatar de AllDays" />
+            <div class="portrait-label">
+              <span>LVL</span>
+              <strong>11</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Tecnologías">
+        <div class="ticker-track">
+          <span>HTML</span><b>✦</b><span>CSS</span><b>✦</b><span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>SQL</span><b>✦</b><span>ANIME</span><b>✦</b>
+          <span>HTML</span><b>✦</b><span>CSS</span><b>✦</b><span>JavaScript</span><b>✦</b><span>TypeScript</span><b>✦</b><span>SQL</span><b>✦</b><span>ANIME</span><b>✦</b>
+        </div>
+      </section>
+
+      <section class="about container" id="sobre-mi">
+        <div>
+          <p class="section-kicker">01 / SOBRE MÍ</p>
+          <h2>Pequeño desarrollador.<br /><em>Grandes ideas.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p>Empecé a estudiar programación a los 9 años. Soy homeschooler en México, desarrolladora autodidacta y me interesa unir la tecnología con la biotecnología para crear soluciones reales.</p>
+          <div class="stats">
+            <div><strong>11</strong><span>años</span></div>
+            <div><strong>73</strong><span>proyectos</span></div>
+            <div><strong>2</strong><span>años creando</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" id="proyectos">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-kicker">02 / PROYECTOS</p>
+              <h2>Mis mundos <em>digitales.</em></h2>
+            </div>
+          </div>
+          <div class="project-grid">
+            <article class="project-card project-featured">
+              <div class="project-preview preview-cash">
+                <span class="preview-code">&lt;/&gt;</span>
+                <div class="preview-panel">
+                  <span>CAJERO GAMER</span>
+                  <strong>Firebase</strong>
+                </div>
+              </div>
+              <div class="project-info">
+                <p>Proyecto insignia · 3 versiones · Firebase</p>
+                <h3>El Cajero Gamer</h3>
+                <p class="project-summary">Base de datos grande, autenticación y conexión online. Tres versiones y experiencia multijugador.</p>
+                <span class="project-arrow" aria-hidden="true">01</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-draw">
+                <div class="draw-canvas"><span>✦</span><i></i></div>
+              </div>
+              <div class="project-info">
+                <p>Wiki · Next.js · IA · Base de datos</p>
+                <h3>Wiki Gamer</h3>
+                <p class="project-summary">Ana responde dudas de Minecraft, Moonwalkers y Clash Royale desde una gran base de datos.</p>
+                <span class="project-arrow" aria-hidden="true">02</span>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-preview preview-kids">
+                <div class="kid-card">A<span>★</span></div>
+              </div>
+              <div class="project-info">
+                <p>Comunidad · En desarrollo</p>
+                <h3>Mongus</h3>
+                <p class="project-summary">Un nuevo proyecto comunitario basado en ideas, personajes y experiencias digitales.</p>
+                <span class="project-arrow" aria-hidden="true">03</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="journey container" id="trayectoria">
+        <div class="section-heading journey-heading">
+          <div>
+            <p class="section-kicker">03 / TRAYECTORIA</p>
+            <h2>De Scratch a <em>crear el futuro.</em></h2>
+          </div>
+          <p class="journey-intro">Una evolución de 2024 a 2026 construida con curiosidad, práctica y proyectos reales.</p>
+        </div>
+        <div class="timeline">
+          <article><span>2024</span><div><strong>Los primeros mundos</strong><p>Scratch, Roblox Studio y Lua, lógica, animaciones y primeros juegos 3D.</p></div></article>
+          <article><span>2024—25</span><div><strong>Web y juegos</strong><p>HTML, CSS y JavaScript; LOVE 2D, Python, física, sonido y nuevos juegos.</p></div></article>
+          <article><span>2025</span><div><strong>73 ideas toman forma</strong><p>Los 73 proyectos, Firebase, React, Next.js, Three.js y una primera demo en YouTube.</p></div></article>
+          <article><span>2026</span><div><strong>IA, 3D y ciencia</strong><p>Wiki Gamer, apps 3D y simulador controlado por movimientos de cámara que pasó a nacional.</p></div></article>
+        </div>
+      </section>
+
+      <section class="skills" id="habilidades">
+        <div class="container skills-grid">
+          <div>
+            <p class="section-kicker">04 / TECNOLOGÍA</p>
+            <h2>Mi stack<br /><em>en crecimiento.</em></h2>
+          </div>
+          <div class="skill-list">
+            <div><span>Scratch</span><b><i style="--level:95%"></i></b><strong>95%</strong></div>
+            <div><span>HTML / CSS</span><b><i style="--level:95%"></i></b><strong>95%</strong></div>
+            <div><span>JavaScript</span><b><i style="--level:90%"></i></b><strong>90%</strong></div>
+            <div><span>React</span><b><i style="--level:70%"></i></b><strong>70%</strong></div>
+            <div><span>Firebase</span><b><i style="--level:55%"></i></b><strong>55%</strong></div>
+            <div><span>Python</span><b><i style="--level:60%"></i></b><strong>60%</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container" id="contacto">
+        <div class="contact-card">
+          <p class="section-kicker">05 / CONTACTO</p>
+          <h2>¿Creamos algo<br /><em>increíble juntos?</em></h2>
+          <div class="social-links">
+            <a href="mailto:dali.retta@gmail.com"><span>Email</span><b>↗</b></a>
+            <a href="https://github.com/AllieGamer265" target="_blank" rel="noreferrer"><span>GitHub</span><b>↗</b></a>
+            <a href="https://www.codedex.io/@AllDays" target="_blank" rel="noreferrer"><span>Codédex</span><b>↗</b></a>
+            <a href="https://instagram.com/alldays151" target="_blank" rel="noreferrer"><span>Instagram</span><b>↗</b></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <a class="brand" href="#inicio"><span class="brand-mark">A</span><span>AllDays</span></a>
+        <p>Diseñado con curiosidad y café ✦ 2026</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
