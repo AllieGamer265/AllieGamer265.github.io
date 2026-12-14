@@ -102,6 +102,12 @@ h2 em { color: var(--lime); font-family: Georgia, serif; font-weight: 400; }
 .draw-canvas span { color: #ff6f9d; font-size: 70px; }
 .draw-canvas i { position: absolute; width: 52px; height: 52px; border: 5px solid #20202c; border-radius: 50%; right: 15%; bottom: 10%; }
 .preview-kids { background: #87d4c5; display: grid; place-items: center; }
+.preview-sim { background: linear-gradient(145deg, #87d4c5, #c4ec96); display: grid; grid-template-columns: 1fr 1.2fr; align-items: center; padding: 24px; }
+.hand-gesture { width: 88px; height: 88px; justify-self: end; display: grid; place-items: center; border: 5px solid #25253a; border-radius: 50%; background: #fff3cd; transform: rotate(-8deg); }
+.hand-gesture span { font-size: 46px; }
+.mushroom-model { width: 150px; height: 180px; position: relative; justify-self: start; }
+.mushroom-model i { position: absolute; width: 140px; height: 72px; left: 5px; top: 18px; border: 6px solid #25253a; border-radius: 80px 80px 18px 18px; background: #ee785f; box-shadow: 10px 10px 0 rgba(37,37,58,.18); }
+.mushroom-model b { position: absolute; width: 56px; height: 112px; left: 47px; bottom: 0; border: 6px solid #25253a; border-radius: 8px 8px 28px 28px; background: #fff4d6; }
 .kid-card { width: 130px; height: 180px; background: #fff3cd; border: 6px solid #25253a; border-radius: 70px 70px 18px 18px; display: grid; place-items: center; font-size: 70px; font-weight: 800; transform: rotate(-4deg); box-shadow: 14px 14px 0 #f3a84c; position: relative; }
 .kid-card span { position: absolute; right: -24px; top: 20px; color: #ff78ab; font-size: 35px; }
 .preview-race { background: linear-gradient(135deg, #ee5b42 0 35%, #17172a 35% 36%, #e8ddce 36%); display: grid; align-items: end; padding: 35px; }
